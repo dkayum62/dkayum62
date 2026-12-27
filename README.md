@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://dkayum62.github.io/">
-  <img src="https://dkayum62.github.io/assets/axiom_suite_architecture_overview.png" alt="Axiom Quantitative Infrastructure & Research — Donald A Kayum, MA(Oxon) ACA" width="100%" />
+  <img src="https://dkayum62.github.io/assets/axiom_suite_architecture_overview.png" alt="Donald A Kayum, MA(Oxon) ACA — Quantitative Infrastructure & Research" width="100%" />
 </a>
 
 <br/>
 
-[![Flagship Website](https://img.shields.io/badge/Flagship%20Website-Axiom%20Quantitative%20Suite-C9A24B?style=for-the-badge)](https://dkayum62.github.io/)
+[![Flagship Website](https://img.shields.io/badge/Website-Donald%20A%20Kayum%20%C2%B7%20Platforms-C9A24B?style=for-the-badge)](https://dkayum62.github.io/)
 [![Research Papers](https://img.shields.io/badge/Open%20Research-Working%20Papers%20%26%20PDFs-1B6B5A?style=for-the-badge)](https://dkayum62.github.io/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20axiomPRISM%202.0.0-0C1D36?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
@@ -21,11 +21,11 @@
 
 **Quantitative Fixed-Income Architect · Author · Independent Valuation & Model-Risk Advisor (London, UK)**
 
-Thirty years across senior fixed-income, derivatives, structured-mortgage, and valuation governance roles (JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent advisory across U.S. & European markets). Creator of the **Axiom Quantitative Infrastructure** and author of the two-volume *Agency MBS* reference treatise (`584` print pages).
+Thirty years across senior fixed-income, derivatives, structured-mortgage, and valuation governance roles (JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent advisory across U.S. & European markets). Architect of **`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, and **`axiomFLUX™ 2.0`**, and author of the two-volume *Agency MBS* reference treatise (`584` print pages).
 
 ---
 
-### The Axiom Quantitative Infrastructure ([Explore Full Specifications →](https://dkayum62.github.io/platforms.html))
+### Quantitative Valuation & Risk Infrastructure ([Explore Full Specifications →](https://dkayum62.github.io/platforms.html))
 
 | Platform | Asset Class & Focus | Flagship Capabilities |
 | :--- | :--- | :--- |
