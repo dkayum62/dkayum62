@@ -9,6 +9,7 @@
 [![Flagship Website](https://img.shields.io/badge/Flagship%20Website-Axiom%20Quantitative%20Suite-C9A24B?style=for-the-badge)](https://dkayum62.github.io/)
 [![Research Papers](https://img.shields.io/badge/Open%20Research-Working%20Papers%20%26%20PDFs-1B6B5A?style=for-the-badge)](https://dkayum62.github.io/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20axiomPRISM%202.0.0-0C1D36?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
 [![Order Vol I on Amazon UK](https://img.shields.io/badge/Amazon%20UK-Agency%20MBS%20Vol.%20I-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.co.uk/dp/1065636415)
 [![Institutional Inquiries](https://img.shields.io/badge/Advisory%20%26%20Demos-Request%20Briefing-A63827?style=for-the-badge)](https://dkayum62.github.io/advisory.html#contact)
 
