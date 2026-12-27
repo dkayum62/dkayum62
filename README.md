@@ -1,0 +1,55 @@
+<div align="center">
+
+<a href="https://dkayum62.github.io/">
+  <img src="https://dkayum62.github.io/assets/axiom_suite_architecture_overview.png" alt="Axiom Quantitative Infrastructure & Research — Donald A Kayum, MA(Oxon) ACA" width="100%" />
+</a>
+
+<br/>
+
+[![Flagship Website](https://img.shields.io/badge/Flagship%20Website-Axiom%20Quantitative%20Suite-C9A24B?style=for-the-badge)](https://dkayum62.github.io/)
+[![Research Papers](https://img.shields.io/badge/Open%20Research-Working%20Papers%20%26%20PDFs-1B6B5A?style=for-the-badge)](https://dkayum62.github.io/research.html)
+[![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20axiomPRISM%202.0.0-0C1D36?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
+[![Order Vol I on Amazon UK](https://img.shields.io/badge/Amazon%20UK-Agency%20MBS%20Vol.%20I-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.co.uk/dp/1065636415)
+[![Institutional Inquiries](https://img.shields.io/badge/Advisory%20%26%20Demos-Request%20Briefing-A63827?style=for-the-badge)](https://dkayum62.github.io/advisory.html#contact)
+
+</div>
+
+---
+
+## Donald A Kayum, MA(Oxon) ACA
+
+**Quantitative Fixed-Income Architect · Author · Independent Valuation & Model-Risk Advisor (London, UK)**
+
+Thirty years across senior fixed-income, derivatives, structured-mortgage, and valuation governance roles (JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent advisory across U.S. & European markets). Creator of the **Axiom Quantitative Infrastructure** and author of the two-volume *Agency MBS* reference treatise (`584` print pages).
+
+---
+
+### The Axiom Quantitative Infrastructure ([Explore Full Specifications →](https://dkayum62.github.io/platforms.html))
+
+| Platform | Asset Class & Focus | Flagship Capabilities |
+| :--- | :--- | :--- |
+| **[`axiomPRISM™ 2.0.0`](https://dkayum62.github.io/platforms.html#prism)** | **U.S. Agency MBS, REMIC & `MSR v2.3`** | Eight integrated production desks · 4-channel competing hazards (`59.8%` OOT $R^2$, `9/9` blind OOT wins) · `1,385+` Agency REMIC deals (`348k+` tranches, `< 1e-10` conservation) · `MSR v2.3` `T+1` Cash VM liquidity trap · 5-layer pricing uncertainty & Entropic `MRVA` |
+| **[`axiomCHORD™ 1.0.0`](https://dkayum62.github.io/platforms.html#chord)** | **USD Term SOFR IRD & Exotics** | Multi-curve SOFR (`1M/3M/6M/OIS/Prime`, `0.0000 bp` repricing) · `91/91` butterfly-free Pure Normal `SABR (β = 0)` 1D PDE (`0.35 bp` RMSE) · Global RFR caplet strip (`1.03 bp`) · `SABR-BGM3F` + 6 benchmark models · `15×15` Cross-Gamma MTD & Fed CCAR |
+| **[`axiomFLUX™ 2.0`](https://dkayum62.github.io/platforms.html#flux)** | **Energy Commodities & Vol Surfaces** | `18` energy curves (WTI, Brent, Henry Hub, WAHA basis, Mont Belvieu NGLs) · SABR delta-grid vol surfaces · Sculpted monthly strips & collars · 260-day full-revaluation Historical `VaR` / `CVaR` & `ASC 820` reconciliation |
+
+---
+
+### Featured Open Research & Working Papers ([Browse Full Research Library →](https://dkayum62.github.io/research.html))
+
+- **Published Working Paper (Full PDF):** [**Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&L Attribution**](https://dkayum62.github.io/papers/smoothness-frtb-mar32.html) — *November 2026 · 7 pp. · JEL: `G12, G13, G21, C58`* ([Direct PDF](https://dkayum62.github.io/papers/Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf))  
+  *Demonstrates analytically and empirically that $C^2$ smoothness and global directional monotonicity cut 5 bps finite-difference OAC RMSE from `150.51` (tree) to `0.98` and achieve Basel `FRTB MAR32 PLA` GREEN-zone compliance (`ρ_S = 0.9847`, `D_KS = 0.048`), whereas even $C^1$ PCHIP fails (`RED`, `D_KS = 0.164`) despite lower CPR RMSE.*
+- **Forthcoming Working Paper Series (`2027`):** Conservative 1D Fokker-Planck Pure Normal `SABR (β = 0)` & RFR Caplet Stripping · Non-Linear `T+1` Cash Variation Margin Traps in Single-Family MSR Hedging · Sculpted Monthly Energy Portfolios Under SABR Delta-Grid Vol Surfaces & 260D Full-Reval VaR.
+
+---
+
+### Reference Treatises & Companion Labs ([Agency MBS Books Portal →](https://dkayum62.github.io/agency-mbs/))
+
+- **Volume I:** *Agency MBS: Markets, Modeling, Valuation, and Risk* (`376` pp. · `27` Chapters · `5` Appendices) — [Amazon UK Paperback](https://www.amazon.co.uk/dp/1065636415) · [Hardcover](https://www.amazon.co.uk/dp/1065636407) · [Kindle](https://www.amazon.co.uk/dp/B0H6LZPSTT)
+- **Volume II:** *Agency MBS: Convexity on the Desk* (`208` pp. · `19` Chapters · `2` Appendices) — [Explore All 46 Chapters](https://github.com/dkayum62/agency-mbs/blob/main/BOOK_CONTENTS.md)
+- **Controlled-Access Companion Python Labs (`8` Jupyter Notebooks + `12`-Week Syllabus):** [Request Verified Reader / Faculty Access →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
+
+---
+
+### Governance, Validation & Advisory ([Contact & Inquiry Form →](https://dkayum62.github.io/advisory.html#contact))
+
+`FRB SR 11-7` · `SR 26-2` · `UK PRA SS1/23` · `OCC 2026-13` · `FHFA AB 2017-03` · `BCBS FRTB MAR32` · `Federal Reserve CCAR` · `ASC 820 / 860-50 / 310-20` · `Basel III & GNMA RBCR`
