@@ -10,7 +10,7 @@
 [![Research Papers](https://img.shields.io/badge/Open%20Research-Working%20Papers%20%26%20PDFs-1B6B5A?style=for-the-badge)](https://dkayum62.github.io/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20axiomPRISM%202.0.0-0C1D36?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
-[![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page%20(Vols%20I%20%26%20II)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.co.uk/~/e/B0HVT9F2Y4)
+[![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page%20(Vols%20I%20%26%20II)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/author/donaldkayum)
 [![Institutional Inquiries](https://img.shields.io/badge/Advisory%20%26%20Demos-Request%20Briefing-A63827?style=for-the-badge)](https://dkayum62.github.io/advisory.html#contact)
 
 </div>
