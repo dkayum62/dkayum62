@@ -8,7 +8,7 @@
 
 [![Flagship Website](https://img.shields.io/badge/Website-Opening%20the%20Black%20Box-C9A24B?style=for-the-badge)](https://donaldkayum.com/)
 [![Experience & Advisory](https://img.shields.io/badge/Advisory%20%26%20Workshops-40%2B%20Years-A63827?style=for-the-badge)](https://donaldkayum.com/advisory.html)
-[![Open Research](https://img.shields.io/badge/Open%20Research-3%20Live%20Working%20Papers-1B6B5A?style=for-the-badge)](https://donaldkayum.com/research.html)
+[![Open Research](https://img.shields.io/badge/Open%20Research-4%20Live%20Working%20Papers-1B6B5A?style=for-the-badge)](https://donaldkayum.com/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20Labs-0C1D36?style=for-the-badge)](https://donaldkayum.com/agency-mbs/)
 [![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/author/donaldkayum)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
@@ -31,6 +31,8 @@ Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, 
   *Constructs a 7-point positive-weight Unscented Entropic MRVA (`71.4×` faster than MC), uncovers opposing skewness (`+11.3%` reserve uplift on `3.0%` discounts vs. `−14.6%` relief on `6.5%` premiums), cures deep-premium `OASD` collapse, and derives Four-Bucket `OAS` attribution with dynamic `BWIC` shading.*
 - **[Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition](https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html)** — *December 2026 · 6 pp. · JEL: `G12, G13, G14, G21, R31`* ([Direct PDF](https://donaldkayum.com/papers/Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf))  
   *Proves double-story sub-additivity (`−7.9/32` to `−28.7/32`; `\$214k` desk overpayment trap), cross-coupon sign inversion across par, a `42.0/32` servicer spread, and the exact UPB-weighting loan-size barbell identity (`\$150k` AOLS trading like `\$220.2k`, `−12.7/32` erosion).*
+- **[Conservative 1D Fokker-Planck Calibration of Pure Normal SABR (β = 0) and Global Regularized RFR Caplet Stripping](https://donaldkayum.com/papers/sabr-fokker-planck-rfr-caplets.html)** — *December 2026 · 5 pp. · JEL: `G12, G13, C61, C63`* ([Direct PDF](https://donaldkayum.com/papers/Kayum_2026_SABR_Fokker_Planck_and_RFR_Caplets.pdf))  
+  *Proves via M-matrix monotonicity that a conservative 1D Fokker-Planck PDE eliminates Hagan wing butterfly arbitrage (`−0.628` density → strictly positive; `91/91` live USD SOFR smiles at `0.35 bp` RMSE) and cuts SOFR RFR caplet stripping roughness by `94.5%`.*
 - **[Smoothness Matters More Than Fit: Why Unconstrained Tree Models Corrupt Agency MBS Convexity and Fail FRTB MAR32 P&L Attribution](https://donaldkayum.com/papers/smoothness-frtb-mar32.html)** — *November 2026 · 7 pp. · JEL: `G12, G13, G21, C58`* ([Direct PDF](https://donaldkayum.com/papers/Kayum_2026_Agency_MBS_Smoothness_and_FRTB_MAR32.pdf))  
   *Proves $C^2$ smoothness and monotonicity cut `5 bps` finite-difference `OAC RMSE` from `150.51` to `0.98` and achieve Basel `FRTB MAR32 PLA` GREEN-zone compliance (`ρ_S = 0.9847`, `D_KS = 0.048`), whereas even $C^1$ `PCHIP` fails (`RED`).*
 
