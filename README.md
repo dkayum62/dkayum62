@@ -19,7 +19,7 @@
 
 ## Donald A Kayum, MA(Oxon) ACA
 
-**Opening the Black Box of Fixed-Income, Derivatives & Risk Valuation · Independent Advisor, Educator & Author (London, UK)**
+**Opening the Black Box: Valuation, Risk Quantification & Disciplined Control · Independent Advisor, Educator & Author (London, UK)**
 
 Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent U.S. & European advisory—spanning fixed income and commodities (1980s–early 1990s), interest rate and credit derivatives (1990s–2000s), and predominantly credit derivatives, structured credit, asset-backed securities, and Agency MBS (late 2000s–present). Educated at Lincoln College, University of Oxford (MA) and ACA-qualified; dedicated to opening quantitative black boxes through independent consultancy, executive education & desk workshops, open working papers, two comprehensive reference volumes (`57` chapters · `774` print pages), and transparent glass-box systems (**`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, **`axiomFLUX™ 2.0`**).
 
