@@ -10,7 +10,7 @@
 [![Research Papers](https://img.shields.io/badge/Open%20Research-Working%20Papers%20%26%20PDFs-1B6B5A?style=for-the-badge)](https://dkayum62.github.io/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20axiomPRISM%202.0.0-0C1D36?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
-[![Order Vol I on Amazon UK](https://img.shields.io/badge/Amazon%20UK-Agency%20MBS%20Vol.%20I-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.co.uk/dp/1065636415)
+[![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page%20(Vols%20I%20%26%20II)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.co.uk/~/e/B0HVT9F2Y4)
 [![Institutional Inquiries](https://img.shields.io/badge/Advisory%20%26%20Demos-Request%20Briefing-A63827?style=for-the-badge)](https://dkayum62.github.io/advisory.html#contact)
 
 </div>
@@ -45,8 +45,8 @@ Thirty years across senior fixed-income, derivatives, structured-mortgage, and v
 
 ### Reference Treatises & Companion Labs ([Agency MBS Books Portal →](https://dkayum62.github.io/agency-mbs/))
 
-- **Volume I:** *Agency MBS: Markets, Modeling, Valuation, and Risk* (`376` pp. · `27` Chapters · `5` Appendices) — [Amazon UK Paperback](https://www.amazon.co.uk/dp/1065636415) · [Hardcover](https://www.amazon.co.uk/dp/1065636407) · [Kindle](https://www.amazon.co.uk/dp/B0H6LZPSTT)
-- **Volume II:** *Agency MBS: Convexity on the Desk* (`208` pp. · `19` Chapters · `2` Appendices) — [Explore All 46 Chapters](https://github.com/dkayum62/agency-mbs/blob/main/BOOK_CONTENTS.md)
+- **Volume I:** *Agency MBS: Markets, Modeling, Valuation, and Risk* (`376` pp. · `27` Chapters · `5` Appendices) — Amazon US: [Paperback](https://amazon.com/dp/1065636415) · [Hardcover](https://amazon.com/dp/1065636407) · [Kindle](https://amazon.com/dp/B0H6LZPSTT) | UK: [Paperback](https://amazon.co.uk/dp/1065636415) · [Hardcover](https://amazon.co.uk/dp/1065636407) · [Kindle](https://amazon.co.uk/dp/B0H6LZPSTT)
+- **Volume II:** *Agency MBS: Convexity on the Desk* (`208` pp. · `19` Chapters · `2` Appendices) — Amazon US: [Paperback](https://amazon.com/dp/106563644X) · [Hardcover](https://amazon.com/dp/1065636431) · [Kindle](https://amazon.com/dp/B0H24NJNJM) | UK: [Paperback](https://amazon.co.uk/dp/106563644X) · [Hardcover](https://amazon.co.uk/dp/1065636431) · [Kindle](https://amazon.co.uk/dp/B0H24NJNJM)
 - **Controlled-Access Companion Python Labs (`8` Jupyter Notebooks + `12`-Week Syllabus):** [Request Verified Reader / Faculty Access →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
 
 ---
