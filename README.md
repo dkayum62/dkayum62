@@ -21,7 +21,7 @@
 
 **Quantitative Fixed-Income Architect · Author · Independent Valuation & Model-Risk Advisor (London, UK)**
 
-Thirty years across senior fixed-income, derivatives, structured-mortgage, and valuation governance roles (JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent advisory across U.S. & European markets). Architect of **`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, and **`axiomFLUX™ 2.0`**, and author of the two-volume *Agency MBS* reference treatise (`584` print pages).
+Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent U.S. & European advisory—specializing in fixed income and commodities (1980s–early 1990s), interest rate and credit derivatives (1990s–2000s), and predominantly credit derivatives, structured credit, and asset-backed securities (late 2000s–present). Educated at Lincoln College, University of Oxford (MA) and ACA-qualified; architect of **`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, and **`axiomFLUX™ 2.0`**, and author of the two-volume *Agency MBS* reference treatise (`584` print pages).
 
 ---
 
