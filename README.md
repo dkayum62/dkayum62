@@ -21,7 +21,7 @@
 
 **Quantitative Fixed-Income Architect · Author · Independent Valuation & Model-Risk Advisor (London, UK)**
 
-Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent U.S. & European advisory—specializing in fixed income and commodities (1980s–early 1990s), interest rate and credit derivatives (1990s–2000s), and predominantly credit derivatives, structured credit, and asset-backed securities (late 2000s–present). Educated at Lincoln College, University of Oxford (MA) and ACA-qualified; architect of **`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, and **`axiomFLUX™ 2.0`**, and author of the two-volume *Agency MBS* reference treatise (`584` print pages).
+Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent U.S. & European advisory—specializing in fixed income and commodities (1980s–early 1990s), interest rate and credit derivatives (1990s–2000s), and predominantly credit derivatives, structured credit, and asset-backed securities (late 2000s–present). Educated at Lincoln College, University of Oxford (MA) and ACA-qualified; architect of **`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, and **`axiomFLUX™ 2.0`**, and author of the two-volume *Agency MBS* reference series (`57` chapters · `774` print pages).
 
 ---
 
@@ -45,8 +45,8 @@ Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, 
 
 ### Reference Treatises & Companion Labs ([Agency MBS Books Portal →](https://donaldkayum.com/agency-mbs/))
 
-- **Volume I:** *Agency MBS: Markets, Modeling, Valuation, and Risk* (`376` pp. · `27` Chapters · `5` Appendices) — Amazon US: [Paperback](https://amazon.com/dp/1065636415) · [Hardcover](https://amazon.com/dp/1065636407) · [Kindle](https://amazon.com/dp/B0H6LZPSTT) | UK: [Paperback](https://amazon.co.uk/dp/1065636415) · [Hardcover](https://amazon.co.uk/dp/1065636407) · [Kindle](https://amazon.co.uk/dp/B0H6LZPSTT)
-- **Volume II:** *Agency MBS: Convexity on the Desk* (`208` pp. · `19` Chapters · `2` Appendices) — Amazon US: [Paperback](https://amazon.com/dp/106563644X) · [Hardcover](https://amazon.com/dp/1065636431) · [Kindle](https://amazon.com/dp/B0H24NJNJM) | UK: [Paperback](https://amazon.co.uk/dp/106563644X) · [Hardcover](https://amazon.co.uk/dp/1065636431) · [Kindle](https://amazon.co.uk/dp/B0H24NJNJM)
+- **Volume I:** *Agency MBS: Markets, Modeling, Valuation, and Risk — From Borrower Behavior to Portfolio Risk* (`410` pp. · `27` Chapters · `5` Appendices · `30` Vector Figures) — Amazon US: [Paperback](https://amazon.com/dp/1065636415) · [Hardcover](https://amazon.com/dp/1065636407) · [Kindle](https://amazon.com/dp/B0H6LZPSTT) | UK: [Paperback](https://amazon.co.uk/dp/1065636415) · [Hardcover](https://amazon.co.uk/dp/1065636407) · [Kindle](https://amazon.co.uk/dp/B0H6LZPSTT)
+- **Volume II:** *Agency MBS: Convexity on the Desk — Trading, Financing, Structuring, Servicing, and Hedging* (`364` pp. · `30` Chapters · `3` Appendices · `57` Figure Plates) — Amazon US: [Paperback](https://amazon.com/dp/106563644X) · [Hardcover](https://amazon.com/dp/1065636431) · [Kindle](https://amazon.com/dp/B0H24NJNJM) | UK: [Paperback](https://amazon.co.uk/dp/106563644X) · [Hardcover](https://amazon.co.uk/dp/1065636431) · [Kindle](https://amazon.co.uk/dp/B0H24NJNJM)
 - **Controlled-Access Companion Python Labs (`8` Jupyter Notebooks + `12`-Week Syllabus):** [Request Verified Reader / Faculty Access →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
 
 ---
