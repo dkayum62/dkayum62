@@ -11,7 +11,7 @@
 [![Open Research](https://img.shields.io/badge/Open%20Research-4%20Live%20Working%20Papers-1B6B5A?style=for-the-badge)](https://donaldkayum.com/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20Labs-0C1D36?style=for-the-badge)](https://donaldkayum.com/agency-mbs/)
 [![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/author/donaldkayum)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donaldkayum/)
 
 </div>
 
