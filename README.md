@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://donaldkayum.com/">
-  <img src="https://donaldkayum.com/assets/axiom_suite_architecture_overview.png" alt="Donald A Kayum, MA(Oxon) ACA — Opening the Black Box: Advisory, Education & Glass-Box Systems" width="100%" />
+  <img src="https://donaldkayum.com/assets/axiom_suite_architecture_overview.png" alt="Donald A Kayum, MA(Oxon) ACA — Insights in Quantitative Finance: Valuation, Risk Quantification & Disciplined Control" width="100%" />
 </a>
 
 <br/>
 
-[![Flagship Website](https://img.shields.io/badge/Website-Opening%20the%20Black%20Box-C9A24B?style=for-the-badge)](https://donaldkayum.com/)
+[![Flagship Website](https://img.shields.io/badge/Website-Insights%20in%20Quant%20Finance-C9A24B?style=for-the-badge)](https://donaldkayum.com/)
 [![Experience & Advisory](https://img.shields.io/badge/Advisory%20%26%20Workshops-40%2B%20Years-A63827?style=for-the-badge)](https://donaldkayum.com/advisory.html)
 [![Open Research](https://img.shields.io/badge/Open%20Research-4%20Live%20Working%20Papers-1B6B5A?style=for-the-badge)](https://donaldkayum.com/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20Labs-0C1D36?style=for-the-badge)](https://donaldkayum.com/agency-mbs/)
@@ -19,9 +19,9 @@
 
 ## Donald A Kayum, MA(Oxon) ACA
 
-**Opening the Black Box: Valuation, Risk Quantification & Disciplined Control · Independent Advisor, Educator & Author (London, UK)**
+**Insights in Quantitative Finance: Valuation, Risk Quantification & Disciplined Control · Independent Advisor, Educator & Author (London, UK)**
 
-Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent U.S. & European advisory—spanning fixed income and commodities (1980s–early 1990s), interest rate and credit derivatives (1990s–2000s), and predominantly credit derivatives, structured credit, asset-backed securities, and Agency MBS (late 2000s–present). Educated at Lincoln College, University of Oxford (MA) and ACA-qualified; dedicated to opening quantitative black boxes through independent consultancy, executive education & desk workshops, open working papers, two comprehensive reference volumes (`57` chapters · `774` print pages), and transparent glass-box systems (**`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, **`axiomFLUX™ 2.0`**).
+Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent U.S. & European advisory—spanning fixed income and commodities (1980s–early 1990s), interest rate and credit derivatives (1990s–2000s), and predominantly credit derivatives, structured credit, asset-backed securities, and Agency MBS (late 2000s–present). Educated at Lincoln College, University of Oxford (MA) and ACA-qualified; dedicated to illuminating quantitative finance and dissecting the anatomy of institutional valuation models through independent consultancy, executive education & desk workshops, open working papers, two comprehensive reference volumes (`57` chapters · `774` print pages), and transparent glass-box systems (**`axiomPRISM™ 2.0.0`**, **`axiomCHORD™ 1.0.0`**, **`axiomFLUX™ 2.0`**).
 
 ---
 
