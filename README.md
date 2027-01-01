@@ -8,7 +8,7 @@
 
 [![Flagship Website](https://img.shields.io/badge/Website-Insights%20in%20Quant%20Finance-C9A24B?style=for-the-badge)](https://donaldkayum.com/)
 [![Experience & Advisory](https://img.shields.io/badge/Advisory%20%26%20Workshops-40%2B%20Years-A63827?style=for-the-badge)](https://donaldkayum.com/advisory.html)
-[![Open Research](https://img.shields.io/badge/Open%20Research-4%20Live%20Working%20Papers-1B6B5A?style=for-the-badge)](https://donaldkayum.com/research.html)
+[![Open Research](https://img.shields.io/badge/Open%20Research-5%20Live%20Working%20Papers-1B6B5A?style=for-the-badge)](https://donaldkayum.com/research.html)
 [![Agency MBS Portal](https://img.shields.io/badge/Agency%20MBS-Books%20%26%20Labs-0C1D36?style=for-the-badge)](https://donaldkayum.com/agency-mbs/)
 [![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/author/donaldkayum)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donaldkayum/)
@@ -27,6 +27,8 @@ Four decades in institutional finance across JPMorgan, Credit Suisse, ABN Amro, 
 
 ### Open Research & Working Papers ([Browse Full Learning Library →](https://donaldkayum.com/research.html))
 
+- **[Capital Allocation, Hedge Effectiveness, and Risk-Adjusted Returns in Agency MBS: An Executive Framework](https://donaldkayum.com/papers/capital-allocation-hedge-effectiveness-raroc.html)** — *January 2027 · 7 pp. · Executive Research Briefing · JEL: `G11, G21, G28, G32`* ([Direct PDF](https://donaldkayum.com/papers/Kayum_2027_Capital_Allocation_Hedge_Effectiveness_and_RAROC_Agency_MBS.pdf))  
+  *Plain-English boardroom briefing for CIOs, CROs, CFOs & Treasurers covering native dual-mode Tier-1 prepayment calibration (zero manual dials), worked hedge effectiveness (`98%` VR, `−62%` tracking error vs. Single 10Y), `+$3.20M/yr` zero-equity reallocation lift, `21.02%` Enterprise Euler `RAROC` (`+$1.575B` EVA), `−61.6%` tail Sharpe haircut, `+41.1%` full-reval `HVaR` gap, and independent validation / Product Control `IPV`.*
 - **[Beyond Point Estimates: Skew-Aware Entropic Model Risk Reserves (MRVA) and Four-Bucket OAS Attribution for Agency MBS](https://donaldkayum.com/papers/entropic-mrva-four-bucket-oas.html)** — *December 2026 · 7 pp. · JEL: `G12, G13, G21, G28, C11`* ([Direct PDF](https://donaldkayum.com/papers/Kayum_2026_Entropic_MRVA_and_Four_Bucket_OAS.pdf))  
   *Constructs a 7-point positive-weight Unscented Entropic MRVA (`71.4×` faster than MC), uncovers opposing skewness (`+11.3%` reserve uplift on `3.0%` discounts vs. `−14.6%` relief on `6.5%` premiums), cures deep-premium `OASD` collapse, and derives Four-Bucket `OAS` attribution with dynamic `BWIC` shading.*
 - **[Why Specified Pool Stories Don't Add Up: Double-Story Sub-Additivity, Cross-Coupon Sign Flips, and Two-Pillar Pay-Up Decomposition](https://donaldkayum.com/papers/specified-pool-subadditivity-sign-flips.html)** — *December 2026 · 6 pp. · JEL: `G12, G13, G14, G21, R31`* ([Direct PDF](https://donaldkayum.com/papers/Kayum_2026_Specified_Pool_Subadditivity_and_Sign_Flips.pdf))  
